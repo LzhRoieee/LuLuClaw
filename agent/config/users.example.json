@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "passwordHash": "scrypt$16384$8$1$REPLACE_WITH_SALT$REPLACE_WITH_HASH",
+      "role": "admin"
+    },
+    {
+      "username": "user",
+      "passwordHash": "scrypt$16384$8$1$REPLACE_WITH_SALT$REPLACE_WITH_HASH",
+      "role": "user"
+    }
+  ]
+}

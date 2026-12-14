@@ -1,0 +1,1 @@
+在工作区文本文件中按正则搜索内容。参数：{"pattern": 必填正则, "include": 可选 glob 过滤, "limit": 可选 1-500}。默认 limit=100；跳过二进制、非法 UTF-8 与大于 1MB 的文件，忽略 node_modules、.git、.local。输出“path:line:text”，单行过长会截断，结果超出 limit 时明确标注。

@@ -1,0 +1,1 @@
+Read a plain UTF-8 text file inside the workspace and return its complete contents, preserving newlines. Input: {"path": string}. Paths may be relative to the workspace or absolute inside it. Directories, media files, symbolic links, oversized files and non-UTF-8 content are rejected.

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="噜噜 · LuLuClaw">
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC46B"/>
+      <stop offset="1" stop-color="#F29A2E"/>
+    </linearGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB552"/>
+      <stop offset="1" stop-color="#EF8F22"/>
+    </linearGradient>
+  </defs>
+  <!-- ears -->
+  <path d="M27 44 L23 15 Q23 12 26 13 L48 27 Z" fill="url(#ear)"/>
+  <path d="M101 44 L105 15 Q105 12 102 13 L80 27 Z" fill="url(#ear)"/>
+  <path d="M30 39 L28 23 L43 32 Z" fill="#FFD9A3"/>
+  <path d="M98 39 L100 23 L85 32 Z" fill="#FFD9A3"/>
+  <!-- head -->
+  <path d="M64 22 C94 22 110 40 110 66 C110 94 92 108 64 108 C36 108 18 94 18 66 C18 40 34 22 64 22 Z" fill="url(#fur)"/>
+  <!-- forehead stripes -->
+  <path d="M52 30 q4 8 0 14" stroke="#D97A15" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M64 27 q4 9 0 16" stroke="#D97A15" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M76 30 q-4 8 0 14" stroke="#D97A15" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <!-- muzzle -->
+  <ellipse cx="64" cy="81" rx="27" ry="19" fill="#FFF4E2"/>
+  <!-- eyes -->
+  <ellipse cx="45" cy="64" rx="7.5" ry="9" fill="#2A2118"/>
+  <ellipse cx="83" cy="64" rx="7.5" ry="9" fill="#2A2118"/>
+  <circle cx="47.5" cy="60.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="85.5" cy="60.5" r="2.6" fill="#FFFFFF"/>
+  <!-- nose + mouth -->
+  <path d="M64 74 l-5 5 h10 Z" fill="#E8776A"/>
+  <path d="M64 79 q-6 8 -13 3" stroke="#8A5A2B" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <path d="M64 79 q6 8 13 3" stroke="#8A5A2B" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <path d="M30 74 h14 M30 82 h13 M98 74 H84 M98 82 H85" stroke="#D98F3B" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- tech tag -->
+  <circle cx="97" cy="95" r="10" fill="#16233A"/>
+  <path d="M92 95 h10 M97 90 v10" stroke="#7CF2C8" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

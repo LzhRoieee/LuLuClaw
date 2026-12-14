@@ -1,0 +1,10 @@
+.local
+node_modules
+run_outputs
+tests
+docs
+README.md
+.gitignore
+*.tmp
+config/users.json
+config/auth-secret

@@ -1,0 +1,16 @@
+{
+  "name": "luluclaw-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LuLuClaw agent kernel M1-M5 with 11 built-in tools and local UI approvals",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test tests/agent.test.ts tests/anthropic.test.ts tests/auth.test.ts tests/provider.test.ts tests/ui.test.ts tests/tools.test.ts tests/context.test.ts tests/execution.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.19.0"
+  }
+}

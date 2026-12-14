@@ -1,0 +1,5 @@
+List the host directories that this session is allowed to mount.
+
+Use this before mount_directory when the user gives a vague location. The result contains each configured mount root plus its first-level directories, with a display name and absolute path. Only directories inside these roots can be mounted. This tool reads directory names only and does not read file contents.
+
+Arguments: none.

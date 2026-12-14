@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="26" viewBox="0 0 400 26" role="img" aria-label="TypeScript · Node.js 24+ · SSE · JSONL">
+  <g fill="#202a3d" stroke="#465167" stroke-width=".8">
+    <rect x=".5" y=".5" width="110" height="25" rx="7"/>
+    <rect x="119.5" y=".5" width="112" height="25" rx="7"/>
+    <rect x="240.5" y=".5" width="67" height="25" rx="7"/>
+    <rect x="316.5" y=".5" width="83" height="25" rx="7"/>
+  </g>
+  <g fill="none" stroke="#ffb253" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 9l-4 4 4 4m8-8 4 4-4 4M19 7l-2 12"/>
+    <path d="M136 6l6 3.5v7L136 20l-6-3.5v-7z"/>
+    <path d="M250 13h3l2-5 4 10 2-5h4"/>
+    <path d="M331 7q-3 0-3 3t-2 3q2 0 2 3t3 3m5-12q3 0 3 3t2 3q-2 0-2 3t-3 3"/>
+  </g>
+  <g fill="#fff" font-family="Arial, sans-serif" font-size="12" font-weight="bold">
+    <text x="33" y="17">TypeScript</text>
+    <text x="150" y="17">Node.js <tspan fill="#ffb253">24+</tspan></text>
+    <text x="273" y="17">SSE</text>
+    <text x="348" y="17">JSONL</text>
+  </g>
+</svg>

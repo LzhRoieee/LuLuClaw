@@ -1,0 +1,14 @@
+{
+  "models": [
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "hint": "1M 上下文"
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "hint": "更强推理"
+    }
+  ]
+}

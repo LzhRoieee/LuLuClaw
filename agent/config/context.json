@@ -1,0 +1,16 @@
+{
+  "totalWindow": 128000,
+  "reservedOutput": 16000,
+  "safetyMargin": 8000,
+  "inputLimit": null,
+  "triggerRatio": 0.8,
+  "targetRatio": 0.6,
+  "minRecentGroups": 2,
+  "previewThresholdTokens": 4000,
+  "previewThresholdBudgetRatio": 0.05,
+  "summaryMaxTokens": 1500,
+  "historyQueryMaxTokens": 2000,
+  "evidenceLineMaxTokens": 60,
+  "strategyVersion": "ctx-v1",
+  "summaryConfigVersion": "summarizer-v1"
+}

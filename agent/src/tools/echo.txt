@@ -1,0 +1,1 @@
+Echo a JSON string back to the model unchanged. Input: {"text": string}. Use this only for a short literal string; it performs no file, network or command access.

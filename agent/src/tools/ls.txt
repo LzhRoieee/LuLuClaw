@@ -1,0 +1,1 @@
+列出工作区内的目录项。参数：{"path": 可选相对/工作区内绝对路径, "depth": 可选 1-10, "limit": 可选 1-1000}。默认 path 为工作区根、depth=1、limit=200；目录排在文件前，忽略 node_modules、.git、.local。输出每行“类型 路径”，类型为 dir/file/link；超出 limit 时明确标注截断。

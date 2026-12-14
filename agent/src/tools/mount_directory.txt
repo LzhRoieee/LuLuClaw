@@ -1,0 +1,8 @@
+Mount a host directory into the current session so file tools can access it.
+
+Use this when the user asks to work on a directory outside the current workspace. First call list_mount_candidates to find an allowed path, then call this tool with its absolute path. The path must be an existing directory under one of the configured mount roots. The tool is dangerous and normally requires approval.
+
+Arguments:
+- path: absolute path of the host directory to mount
+
+The mounted realpath is recorded as a session mount and is available to read_file, ls, glob, grep, write, edit, multiedit and apply_patch. Mounting the same directory again is a safe no-op. Do not inspect LuLuClaw source code or logs to learn how mounting works.
